@@ -4,7 +4,7 @@ A React single page application where university students sign in with their ins
 
 Built for CSE-2340 Software Development I, Mini Project 5–6 (MP5: React SPA, MP6: Firebase Authentication and Firestore). It extends the earlier Secure Login Portal and Notes practical work.
 
-Live site: https://campus-workspace.vercel.app (replace after deploying)
+Live site: https://campus-workspace-d8h3.vercel.app
 GitHub: https://github.com/Juhair71/campus-workspace
 
 Features
