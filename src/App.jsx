@@ -242,3 +242,4 @@ function Dashboard() {
       <h1 style={{ marginBottom: "6px" }}>Student Dashboard</h1>
       <p style={{ color: "#64748b", marginBottom: "28px" }}>Signed in as: <strong>{user?.email}</strong></p>
       <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: "20px" }}>
+        <div style={styles.card}>
